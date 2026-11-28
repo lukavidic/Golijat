@@ -1924,7 +1924,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x08"
+		(symbol "Connector_Generic:Conn_01x09"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1935,7 +1935,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 10.16 0)
+				(at 0 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1944,7 +1944,7 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x08"
+			(property "Value" "Conn_01x09"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1976,7 +1976,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x09, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2009,9 +2009,9 @@
 					)
 				)
 			)
-			(symbol "Conn_01x08_1_1"
+			(symbol "Conn_01x09_1_1"
 				(rectangle
-					(start -1.27 8.89)
+					(start -1.27 11.43)
 					(end 1.27 -11.43)
 					(stroke
 						(width 0.254)
@@ -2019,6 +2019,17 @@
 					)
 					(fill
 						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 10.287)
+					(end 0 10.033)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(rectangle
@@ -2110,7 +2121,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 7.62 0)
+					(at -5.08 10.16 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -2128,7 +2139,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 5.08 0)
+					(at -5.08 7.62 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -2146,7 +2157,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 2.54 0)
+					(at -5.08 5.08 0)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -2164,7 +2175,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_4"
 						(effects
@@ -2182,7 +2193,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_5"
 						(effects
@@ -2200,7 +2211,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -5.08 0)
+					(at -5.08 -2.54 0)
 					(length 3.81)
 					(name "Pin_6"
 						(effects
@@ -2218,7 +2229,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -7.62 0)
+					(at -5.08 -5.08 0)
 					(length 3.81)
 					(name "Pin_7"
 						(effects
@@ -2236,7 +2247,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -10.16 0)
+					(at -5.08 -7.62 0)
 					(length 3.81)
 					(name "Pin_8"
 						(effects
@@ -2246,6 +2257,24 @@
 						)
 					)
 					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4924,7 +4953,7 @@
 		)
 		(uuid "376af75f-285b-4fba-8969-557f72ae374b")
 	)
-	(text "J_TOP: interfejs za top.\nPull-down 10k drži CHARGE, FIRE i\nAUX na nuli pri resetu."
+	(text "J_TOP: interfejs za top.\nPull-down 10k drži CHARGE, FIRE i\nEXTRA na nuli pri resetu."
 		(exclude_from_sim no)
 		(at 230.378 123.19 0)
 		(effects
@@ -5064,7 +5093,7 @@
 		)
 		(uuid "c9e3ef29-96ef-4e95-81b8-864098bee7d7")
 	)
-	(text "J_EXT: rezerve. RB2, RA1 i RA4 ne podnose 5 V."
+	(text "J_EXT: rezerve. RB2, RA1, RA3 i RA4 ne podnose 5 V."
 		(exclude_from_sim no)
 		(at 121.412 213.106 0)
 		(effects
@@ -5894,13 +5923,13 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 157.48) (xy 172.72 157.48)
+			(xy 120.65 72.39) (xy 128.27 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4d37572e-7505-42f2-bd98-727d5c38a862")
+		(uuid "4f27d830-a9fe-4b91-a9ac-2f94c5451294")
 	)
 	(wire
 		(pts
@@ -6154,16 +6183,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 72.39) (xy 128.27 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70b9c23e-0487-4ef5-aa14-bae2778d2c04")
-	)
-	(wire
-		(pts
 			(xy 314.96 142.24) (xy 314.96 144.78)
 		)
 		(stroke
@@ -6221,16 +6240,6 @@
 			(type default)
 		)
 		(uuid "735bea6d-429b-4998-9f27-563590168b83")
-	)
-	(wire
-		(pts
-			(xy 180.34 157.48) (xy 181.61 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "751ff337-1339-48a9-82c5-fef2e9cf2413")
 	)
 	(wire
 		(pts
@@ -6321,6 +6330,16 @@
 			(type default)
 		)
 		(uuid "7dea59a7-2298-4c99-bb38-e69d7d7b7540")
+	)
+	(wire
+		(pts
+			(xy 107.95 72.39) (xy 113.03 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f1dace0-2242-4474-8829-01dbd6873186")
 	)
 	(wire
 		(pts
@@ -6644,16 +6663,6 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 157.48) (xy 162.56 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a97c8b5b-dad5-4d32-a1e5-ad32beeabf44")
-	)
-	(wire
-		(pts
 			(xy 52.07 62.23) (xy 52.07 64.77)
 		)
 		(stroke
@@ -6861,6 +6870,16 @@
 			(type default)
 		)
 		(uuid "c355277b-7397-4db4-bb52-04296f288367")
+	)
+	(wire
+		(pts
+			(xy 115.57 237.49) (xy 120.65 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c35739fe-f327-4661-96b3-2dee5466c0e5")
 	)
 	(wire
 		(pts
@@ -7272,6 +7291,16 @@
 		)
 		(uuid "0fd487e4-fbc0-4926-8ef5-fa89eeea448c")
 	)
+	(label "EXT_RA3"
+		(at 107.95 72.39 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "12e94fb0-f623-4c56-a957-13dc5eb0dd99")
+	)
 	(label "DEBUG_OUT"
 		(at 57.15 181.61 270)
 		(effects
@@ -7532,7 +7561,7 @@
 		)
 		(uuid "577aa65b-ab0b-461b-9df7-9969eaf74b62")
 	)
-	(label "TOP_AUX"
+	(label "TOP_EXTRA"
 		(at 222.25 142.24 0)
 		(effects
 			(font
@@ -7622,7 +7651,7 @@
 		)
 		(uuid "6fa8d969-5aaa-4916-88fc-476c88a20d8b")
 	)
-	(label "TOP_AUX"
+	(label "TOP_EXTRA"
 		(at 273.05 128.27 90)
 		(effects
 			(font
@@ -7922,16 +7951,6 @@
 		)
 		(uuid "ab6450b0-4669-4727-8951-de8f3def1818")
 	)
-	(label "LED"
-		(at 158.75 157.48 0)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-			(justify left bottom)
-		)
-		(uuid "adab1c6b-c5b4-4463-95b0-a1b169711593")
-	)
 	(label "IR_OUT"
 		(at 177.8 186.69 180)
 		(effects
@@ -7942,7 +7961,7 @@
 		)
 		(uuid "b411caf9-01f3-4266-b233-95f675641334")
 	)
-	(label "TOP_AUX"
+	(label "TOP_EXTRA"
 		(at 124.46 52.07 0)
 		(effects
 			(font
@@ -8032,6 +8051,16 @@
 		)
 		(uuid "c80fa63b-6a72-48b4-b942-3f906c9fe90f")
 	)
+	(label "EXT_RA3"
+		(at 115.57 237.49 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "c899445c-518b-4b75-92ee-8608c4ca5dfb")
+	)
 	(label "MCLR"
 		(at 125.73 49.53 0)
 		(effects
@@ -8091,16 +8120,6 @@
 			(justify left bottom)
 		)
 		(uuid "d70bd904-8923-4084-aa5d-a50b07a5557a")
-	)
-	(label "LED"
-		(at 124.46 72.39 0)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-			(justify left bottom)
-		)
-		(uuid "d850a476-19c5-4fa0-aeca-50501a158657")
 	)
 	(label "HC_TRIG"
 		(at 327.66 207.01 0)
@@ -10127,85 +10146,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 166.37 157.48 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3718019f-fc16-4b51-bac3-245aa74c29bf")
-		(property "Reference" "R3"
-			(at 166.116 153.924 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 166.37 155.448 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 166.37 159.258 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 166.37 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "03269190-6cdb-4514-a09d-e70742ab6ae5")
-		)
-		(pin "2"
-			(uuid "8b2a39f4-2019-4d15-88b7-51d36e1a7283")
-		)
-		(instances
-			(project "golijat"
-				(path "/3aad3309-2153-46d3-b32d-b3da687c4746"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 76.2 58.42 0)
 		(unit 1)
 		(body_style 1)
@@ -11262,6 +11202,7 @@
 		(uuid "62bd7086-4124-48da-8884-3a415461d83f")
 		(property "Reference" "D2"
 			(at 176.276 160.02 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11352,6 +11293,7 @@
 		(uuid "6448fde4-44ee-4786-b4b6-cc32a3a8ee8b")
 		(property "Reference" "R4"
 			(at 166.116 160.274 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11653,8 +11595,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x08")
-		(at 125.73 224.79 0)
+		(lib_id "Connector_Generic:Conn_01x09")
+		(at 125.73 227.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11664,7 +11606,7 @@
 		(dnp no)
 		(uuid "6a0d5a5d-4b89-4342-8927-7f128a0b9195")
 		(property "Reference" "J12"
-			(at 128.016 224.79 0)
+			(at 128.016 227.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11675,7 +11617,7 @@
 			)
 		)
 		(property "Value" "J_EXT"
-			(at 128.016 226.568 0)
+			(at 128.016 229.108 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11685,8 +11627,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
-			(at 125.73 224.79 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical"
+			(at 125.73 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11697,7 +11639,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 224.79 0)
+			(at 125.73 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11707,8 +11649,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 125.73 224.79 0)
+		(property "Description" "Generic connector, single row, 01x09, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 125.73 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11741,6 +11683,9 @@
 		)
 		(pin "8"
 			(uuid "c06a8d02-615b-4131-add6-667d9aca2f7c")
+		)
+		(pin "9"
+			(uuid "fd5e0910-286e-4364-bebe-07dd00b5613b")
 		)
 		(instances
 			(project "golijat"
@@ -12481,86 +12426,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 181.61 157.48 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7a6fd5a4-5801-40f5-a647-6f19079c33b8")
-		(property "Reference" "#PWR021"
-			(at 187.96 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 185.42 157.4801 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 181.61 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 181.61 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 181.61 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0593a146-72cb-4df8-ae43-9f64522124cd")
-		)
-		(instances
-			(project "golijat"
-				(path "/3aad3309-2153-46d3-b32d-b3da687c4746"
-					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 274.32 208.28 180)
 		(unit 1)
@@ -13090,7 +12955,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_5x3"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
 			(at 47.9552 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -14133,7 +13998,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
 			(at 237.49 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -14532,7 +14397,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_5x3"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
 			(at 140.6652 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -14613,7 +14478,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_5x3"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
 			(at 116.5352 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -16738,6 +16603,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 116.84 72.39 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c74f9c8a-9d63-4bd7-a0ba-4d653f530c7e")
+		(property "Reference" "R32"
+			(at 116.586 68.834 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 116.84 70.358 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 116.84 74.168 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 116.84 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e79ee1f9-e641-4e4e-bc87-d4b57e4129b6")
+		)
+		(pin "2"
+			(uuid "a0c6c369-b562-4455-b077-43e2c454e15a")
+		)
+		(instances
+			(project "golijat"
+				(path "/3aad3309-2153-46d3-b32d-b3da687c4746"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 140.97 191.77 270)
 		(unit 1)
@@ -16818,96 +16763,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 176.53 157.48 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ca69de68-9ce1-42aa-adc0-097733a598b1")
-		(property "Reference" "D1"
-			(at 176.276 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 176.53 155.194 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 176.53 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 176.53 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 176.53 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 176.53 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ac2137e0-0e4a-492f-82f4-43c3d4c799ca")
-		)
-		(pin "1"
-			(uuid "0457899e-774a-47c0-b334-a44f693ddbb7")
-		)
-		(instances
-			(project "golijat"
-				(path "/3aad3309-2153-46d3-b32d-b3da687c4746"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Regulator_Linear:AMS1117-3.3")
 		(at 52.07 54.61 0)
 		(unit 1)
@@ -16916,7 +16771,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "ca97c173-e66a-48c2-bd90-a2c0eaf7f747")
 		(property "Reference" "U3"
