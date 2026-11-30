@@ -9,6 +9,7 @@
 		(date "2026-11-23")
 		(rev "0.2")
 		(company "ETF Banja Luka")
+		(comment 1 "Autor: Nikola Janković")
 	)
 	(lib_symbols
 		(symbol "2026-11-22_15-11-32:PIC24FJ64GA702-I_SO"
