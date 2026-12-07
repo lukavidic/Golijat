@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Golijat - upravljačka ploča (PIC24FJ64GA702)")
-		(date "2026-11-23")
+		(date "2026-12-06")
 		(rev "0.2")
 		(company "ETF Banja Luka")
 		(comment 1 "Autor: Nikola Janković")
@@ -4899,7 +4899,7 @@
 		)
 		(uuid "9bb06dfd-5641-4f40-b94b-0e7888dabe8d")
 	)
-	(text "ESP-01 (gledano sa strane čipa, antena prema van):\n1 TXD   2 GND\n3 CH_PD 4 GPIO2\n5 RST   6 GPIO0\n7 VCC   8 RXD\nAntena prema ivici ploče. Footprint: PinSocket 2x04, bez ogledanja."
+	(text "ESP-01 (gledano sa strane čipa, antena prema van):\n1 TXD   2 GND\n3 CH_PD 4 GPIO2\n5 RST   6 GPIO0\n7 VCC   8 RXD\nAntena prema ivici ploče.\nFootprint: PinHeader 2x04 (isti padovi). Kupiti ŽENSKI header 2x04."
 		(exclude_from_sim no)
 		(at 130.556 148.59 0)
 		(effects
@@ -11499,7 +11499,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TBD"
+		(property "Value" "100k"
 			(at 316.738 139.192 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13440,7 +13440,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "9c9896b8-4c7c-4b98-a031-831a951029a8")
 		(property "Reference" "F1"
 			(at 232.41 157.988 90)
@@ -13452,7 +13452,7 @@
 				)
 			)
 		)
-		(property "Value" "PTC TBD"
+		(property "Value" "DNP (JP1 otvoren)"
 			(at 232.41 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17030,7 +17030,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TBD"
+		(property "Value" "10k"
 			(at 316.738 151.892 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18085,7 +18085,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TBD"
+		(property "Value" "100k"
 			(at 316.484 128.778 0)
 			(show_name no)
 			(do_not_autoplace no)
