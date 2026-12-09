@@ -14775,10 +14775,34 @@
 			(justify left bottom mirror)
 		)
 	)
+	(gr_text "GND"
+		(at 91.2 138.92 0)
+		(layer "B.SilkS")
+		(uuid "97e7d523-1cd6-4751-ada5-2edcd2dbdc93")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(gr_text "+5V\n"
 		(at 91.39 131.6 0)
 		(layer "B.SilkS")
 		(uuid "8c664f68-2255-4314-bcf8-23c6f7766ff4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "+5V"
+		(at 91.4 144.1 0)
+		(layer "B.SilkS")
+		(uuid "99dff668-d127-4c74-a351-b49071a78666")
 		(effects
 			(font
 				(size 1 1)
@@ -14823,6 +14847,18 @@
 			(justify left bottom mirror)
 		)
 	)
+	(gr_text "VBAT"
+		(at 91.71 146.69 0)
+		(layer "B.SilkS")
+		(uuid "5661d39a-c727-4694-98da-889a13ef79cf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(gr_text "PGC1"
 		(at 91.77 122.12 0)
 		(layer "B.SilkS")
@@ -14847,30 +14883,6 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "3:5V"
-		(at 92.37 143.91 0)
-		(layer "B.SilkS")
-		(uuid "99dff668-d127-4c74-a351-b49071a78666")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom mirror)
-		)
-	)
-	(gr_text "4:VBAT"
-		(at 92.38 146.82 0)
-		(layer "B.SilkS")
-		(uuid "5661d39a-c727-4694-98da-889a13ef79cf")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom mirror)
-		)
-	)
 	(gr_text "+3.3V"
 		(at 92.38 156.26 0)
 		(layer "B.SilkS")
@@ -14883,22 +14895,10 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "2:3V3"
-		(at 92.4 141.58 0)
+	(gr_text "+3.3V"
+		(at 92.48 114.8 0)
 		(layer "B.SilkS")
-		(uuid "91a05180-2f5c-4225-925d-3a071056d9b6")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom mirror)
-		)
-	)
-	(gr_text "1:GND "
-		(at 92.41 138.94 0)
-		(layer "B.SilkS")
-		(uuid "97e7d523-1cd6-4751-ada5-2edcd2dbdc93")
+		(uuid "cf66698e-6ccc-4dea-aa92-43ff0bc3a4c3")
 		(effects
 			(font
 				(size 1 1)
@@ -14908,9 +14908,9 @@
 		)
 	)
 	(gr_text "+3.3V"
-		(at 92.48 114.8 0)
+		(at 92.61 141.55 0)
 		(layer "B.SilkS")
-		(uuid "cf66698e-6ccc-4dea-aa92-43ff0bc3a4c3")
+		(uuid "91a05180-2f5c-4225-925d-3a071056d9b6")
 		(effects
 			(font
 				(size 1 1)
