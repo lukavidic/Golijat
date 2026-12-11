@@ -1,0 +1,28 @@
+# mikroC
+*.hex
+*.asm
+*.lst
+*.mcl
+*.dct
+*.dlt
+*.log
+*.brk
+*.cp
+*.ihex
+*.c.ini
+*.mcpds.ini
+
+# KiCad
+.history/
+*.bak
+*-backups/
+
+# mikroC (dodatno)
+*.ini
+*.bmk
+*.dbg
+*_callertable.txt
+*.user.dic
+
+# KiCad (lokalna podesavanja korisnika)
+*.kicad_prl
