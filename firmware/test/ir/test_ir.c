@@ -13,8 +13,8 @@ void main() {
   UART1_Write_Text("Test IR senzora\r\n");
 
   while (1) {
-    adc_val = ir_read_adc();
-    cm = ir_read_cm();
+    adc_val = ir_read_adc();       // jedno mjerenje
+    cm = ir_adc_to_cm(adc_val);    // isto mjerenje pretvoreno u cm
 
     WordToStr(adc_val, txt);
     UART1_Write_Text("ADC: ");

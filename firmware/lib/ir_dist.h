@@ -11,8 +11,9 @@
 #define IR_PREBLIZU     0     // meta blize od 10 cm
 #define IR_NEMA_METE    999   // nema mete ili je dalje od 120 cm
 
-void ir_init(void);                 // podesava pin i ADC
-unsigned int ir_read_adc(void);     // vraca usrednjenu ADC vrijednost (0-1023)
-unsigned int ir_read_cm(void);      // vraca udaljenost u cm (10-120), 0 ili 999
+void ir_init(void);                            // podesava pin i ADC
+unsigned int ir_read_adc(void);                // vraca usrednjenu ADC vrijednost (0-1023)
+unsigned int ir_adc_to_cm(unsigned int adc);   // pretvara ADC vrijednost u cm (10-120), 0 ili 999
+unsigned int ir_read_cm(void);                 // mjeri i vraca udaljenost u cm
 
 #endif

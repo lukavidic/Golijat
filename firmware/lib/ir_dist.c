@@ -26,11 +26,9 @@ unsigned int ir_read_adc(void) {
   return sum / IR_UZORCI;
 }
 
-unsigned int ir_read_cm(void) {
-  unsigned int adc, i;
+unsigned int ir_adc_to_cm(unsigned int adc) {
+  unsigned int i;
   unsigned long cm;
-
-  adc = ir_read_adc();
 
   if (adc > IR_ADC_PREBLIZU)                return IR_PREBLIZU;    // blize od 10 cm
   if (adc >= ir_adc[0])                     return ir_cm[0];       // oko 10 cm
@@ -46,4 +44,8 @@ unsigned int ir_read_cm(void) {
     }
   }
   return IR_NEMA_METE;
+}
+
+unsigned int ir_read_cm(void) {
+  return ir_adc_to_cm(ir_read_adc());
 }
