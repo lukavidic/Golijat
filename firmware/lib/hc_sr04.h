@@ -7,7 +7,9 @@
 #define HC_SR04_FCY_HZ 4000000UL
 #endif
 
+#define HC_SR04_MIN_CM   3.0
 #define HC_SR04_MAX_CM 400.0
+
 #define HC_SR04_ERROR  (-1.0)
 
 /* Initialize RA0 (TRIG), RA1 (ECHO), and Timer1.

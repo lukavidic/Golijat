@@ -10,6 +10,12 @@ sbit HC_ECHO_DIR at TRISA1_bit;
 #define TIMER1_TICK_US (TIMER1_PRESCALER * 1000000.0 / HC_SR04_FCY_HZ)
 #define ECHO_START_TIMEOUT_TICKS ((unsigned int)(30000.0 / TIMER1_TICK_US))
 #define ECHO_HIGH_TIMEOUT_TICKS  ((unsigned int)(25000.0 / TIMER1_TICK_US))
+#define MIN_ECHO_TICKS ((unsigned int)( \
+    (HC_SR04_MIN_CM * 58UL * \
+    (HC_SR04_FCY_HZ / 1000UL) + \
+    TIMER1_PRESCALER * 1000UL - 1UL) / \
+    (TIMER1_PRESCALER * 1000UL)))
+
 
 void HC_SR04_Init(void) {
     /* Set output latch before enabling the output driver. */
@@ -63,10 +69,16 @@ float HC_SR04_ReadCm(void) {
     T1CON = 0x0020;
     pulse_ticks = TMR1;
 
-    /* Round-trip echo time in microseconds divided by 58 gives cm. */
-    distance_cm = (pulse_ticks * TIMER1_TICK_US) / 58.0;
-    if (distance_cm > HC_SR04_MAX_CM) {
+       if (pulse_ticks < MIN_ECHO_TICKS) {
+
         return HC_SR04_ERROR;
     }
+
+    /* Round-trip echo time in microseconds divided by 58 gives cm. */
+    distance_cm = (pulse_ticks * TIMER1_TICK_US) / 58.0;
+  if (distance_cm < HC_SR04_MIN_CM ||
+    distance_cm > HC_SR04_MAX_CM) {
+    return HC_SR04_ERROR;
+}
     return distance_cm;
 }
